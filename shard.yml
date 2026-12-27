@@ -1,0 +1,10 @@
+name: ara4954
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Metalwork & Hardware Curator — metalwork & hardware curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4954, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4954:
+    main: src/main.cr
